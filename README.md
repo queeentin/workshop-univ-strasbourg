@@ -1,5 +1,5 @@
-# Workshop université de Strasbourg
+# Workshop Université de Strasbourg
 
-## Du 11 au 15 janvier 2027
+**Du 11 au 15 janvier 2027**
 
-Projet de workshop avec les étudiant·es du master *Design graphique et cultures visuelles* de l'université de Strasbourg
+Projet de workshop avec les étudiant·es du master *Design graphique et cultures visuelles* de l'Université de Strasbourg
