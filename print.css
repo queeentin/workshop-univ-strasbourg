@@ -1,0 +1,32 @@
+@page{
+    margin: 10mm 0;
+}
+
+header{
+    background-color: transparent !important;
+    padding: 1em 3em;
+}
+
+main{
+
+    .description{
+        background-color: transparent !important;
+        padding: 1em 3em;
+
+        ul{
+            li{
+                break-inside: avoid;
+            }
+        }
+    }
+
+    .calendar{
+        padding: 1em 3em;
+
+        .caption{
+            ul{
+                flex-wrap: wrap !important;
+            }
+        }
+    }
+}
